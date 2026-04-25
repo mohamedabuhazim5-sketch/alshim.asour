@@ -1,0 +1,22 @@
+{
+  "name": "al-shaimaa-ultra-max-complete",
+  "version": "10.0.0",
+  "private": true,
+  "description": "Final complete Ultra Max image enhancer: girly premium UI, Auto Quality Coach, strict face lock, Pro Polish, optional AI, Supabase usage-only logging, and no image history.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.8",
+    "next": "^15.3.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "eslint": "^9.0.0",
+    "eslint-config-next": "^15.3.0"
+  }
+}

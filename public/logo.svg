@@ -1,0 +1,15 @@
+<svg width="260" height="260" viewBox="0 0 260 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="260" height="260" rx="64" fill="#07070A"/>
+  <path d="M48 162C72 108 106 74 145 58C128 90 132 122 170 150C132 150 92 155 48 162Z" fill="url(#g1)"/>
+  <path d="M82 190C137 193 181 174 214 135C199 190 154 216 82 190Z" fill="#F7D47D" opacity=".92"/>
+  <circle cx="178" cy="86" r="18" fill="#FFF8E8" opacity=".96"/>
+  <circle cx="197" cy="70" r="7" fill="#F7D47D"/>
+  <path d="M58 63L77 73L58 83L48 102L38 83L19 73L38 63L48 44L58 63Z" fill="#F7D47D" opacity=".85"/>
+  <text x="130" y="226" text-anchor="middle" font-size="32" fill="#F7D47D" font-family="Arial, sans-serif" font-weight="800">الشيماء</text>
+  <defs>
+    <linearGradient id="g1" x1="51" y1="161" x2="162" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B9802B"/>
+      <stop offset="1" stop-color="#FFF2B2"/>
+    </linearGradient>
+  </defs>
+</svg>
